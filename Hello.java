@@ -1,7 +1,5 @@
-public clas Hello {
-  public static void main(String[] args){
-    system.out.println("Hello from jenkins pipeline!");
-  }
+public class Hello {
+    public static void main(String[] args) {
+        System.out.println("Hello from Jenkins!");
+    }
 }
- 
-  
